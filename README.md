@@ -136,6 +136,9 @@ enpal.0.wallbox_control.<state>
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Raised minimum js-controller dependency to 7.0.7 (repository checker E1057)
+
 ### 0.5.0 (2026-12-21)
 - (skvarel) Updated @iobroker/testing to 6.3.4 (repository checker S0064)
 - (skvarel) Created missing `info` channel above `info.connection`
