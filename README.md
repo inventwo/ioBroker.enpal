@@ -136,7 +136,7 @@ enpal.0.wallbox_control.<state>
 <!--
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.5.1 (2026-12-21)
 - (skvarel) Raised minimum js-controller dependency to 7.0.7 (repository checker E1057)
 
 ### 0.5.0 (2026-12-21)
@@ -155,9 +155,6 @@ enpal.0.wallbox_control.<state>
 - (skvarel) Fixed missing wallbox_help_readme translation in English and German admin UI
 - (skvarel) Replaced plain timers in wallbox client with adapter-core setInterval, setTimeout and delay helpers
 - (skvarel) Updated iobroker/types for js-controller 7.1 compatibility
-
-### 0.4.1 (2026-06-10)
-- (skvarel) Typed adapter and instance root namespaces as meta folders for a cleaner object tree
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)

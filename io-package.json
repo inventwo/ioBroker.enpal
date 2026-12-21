@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "enpal",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "news": {
+      "0.5.1": {
+        "en": "Raised minimum js-controller dependency to 7.0.7 (repository checker E1057)",
+        "de": "Minimale JS-Controller-Abhängigkeit auf 7.0.7 erhöht (Repository-Checker E1057)",
+        "ru": "Минимальная зависимость js-контроллера повышена до 7.0.7 (средство проверки репозитория E1057)",
+        "pt": "Aumentou a dependência mínima do js-controller para 7.0.7 (E1057)",
+        "nl": "Minimale afhankelijkheid van js-controllers verhoogd naar 7.0.7 (repository checker E1057)",
+        "fr": "Dépendance minimale à JS-Controller augmentée à 7.0.7 (Repository Checker E1057)",
+        "it": "La dipendenza minima da js-controller è aumentata a 7.0.7 (Repository Checker E1057)",
+        "es": "Aumentó la dependencia mínima del controlador js a 7.0.7 (comprobador de repositorios E1057)",
+        "pl": "Podniesiono minimalną zależność kontrolera js do 7.0.7 (moduł sprawdzania repozytorium E1057)",
+        "uk": "Підвищена мінімальна залежність js-контролера до 7.0.7 (перевірка сховища E1057)",
+        "zh-cn": "将最低 js-controller 依赖关系提高到 7.0.7（存储库检查器 E1057）"
+      },
       "0.5.0": {
         "en": "Updated @iobroker/testing to 6.3.4 (repository checker S0064)\nCreated missing `info` channel above `info.connection`",
         "de": "@iobroker /testing auf 6.3.4 aktualisiert (Repository-Checker S0064)\nFehlendes „Info“ -Kanal über „info.connection“ erstellt",
@@ -80,19 +93,6 @@
         "pl": "Dodano automaticChargeStatus (automatyczne ładowanie wtyczek, od / deviceMessages)\nNaprawiono normalizację stanu dla wartości OCPP (np. SuspendedEV zamiast Suspendedev)\nUdokumentowane wartości stanu złącza ściennego w README\nDodano warunkową tablicę pomocy z danymi i dokumentacją stanu",
         "uk": "Додана читано-тільки стінкова скринька стан автоматичногоChargeStatus (автоматична зарядка на плагіні, від /deviceMessages)\nФіксований роз'єм Стандартизація значень OCPP (наприклад, SuspendedEV замість Suspendedev)\nЗначення стану роз'єму стінок у README\nДодана умовна стінкова скринька допоможе вкладка з точкою обробки даних та документацією стану",
         "zh-cn": "添加只读的墙盒状态自动管理员状态(插件自动充电,来自/deviceMessages)\nOCPP 值的固定连接器状态常态化( 如 suspendEV 而不是 suspendev)\n在 README 中记录的墙盒连接器状态值\n添加带有数据点和状态文档的有条件的墙框帮助标签"
-      },
-      "0.3.0": {
-        "en": "Added optional wallbox control via Enpal Box web interface (Blazor SignalR)\nNew config option: wallbox_enabled (checkbox); Enpal Box URL is derived automatically from InfluxDB URL\nNew states under wallbox_control: start, stop, mode, currentMode, connectorStatus",
-        "de": "Optionale Wallbox-Steuerung über das Enpal Box Webinterface (Blazor SignalR) hinzugefügt\nNeue Konfigurationsoption: wallbox enabled (Checkbox); Enpal Box URL wird automatisch von der InfluxDB URL abgeleitet\nNeue Zustände unter wallbox control: start, stop, mode, currentMode, connectorStatus",
-        "ru": "Дополнительное управление настенной коробкой через веб-интерфейс Enpal Box (Blazor SignalR)\nНовая опция конфигурирования: wallbox enabled (checkbox); URL-адрес Enpal Box получен автоматически из URL-адреса InfluxDB\nНовые состояния под Wallbox control: запуск, остановка, режим, текущий режим, коннекторСтатус",
-        "pt": "Adicionado controle opcional wallbox via Enpal Box web interface (Blazor SignalR)\nNova opção de configuração: wallbox  enabled (checkbox); O URL do Enpal Box é derivado automaticamente do URL do InfluxDB\nNovos estados sob wallbox control: start, stop, mode, currentMode, connectorStatus",
-        "nl": "Toegevoegd optionele wallbox control via Enpal Box web interface (Blazor SignalR)\nNieuwe configuratieoptie: wallbox enabled (checkbox); Enpal Box URL wordt automatisch afgeleid van InfluxDB URL\nNieuwe toestanden onder wallbox control: start, stop, modus, currentMode, connectorStatus",
-        "fr": "Ajout de la commande optionnelle wallbox via l'interface web Enpal Box (Blazor SignalR)\nNouvelle option de configuration : wallbox enabled (checkbox); l'URL Enpal Box est dérivée automatiquement de l'URL InfluxDB\nNouveaux états sous wallbox control: start, stop, mode, currentMode, connectorStatus",
-        "it": "Aggiunto il controllo della parete opzionale tramite l'interfaccia web Enpal Box (Blazor SignalR)\nNuova opzione di configurazione: wallbox enabled (checkbox); Enpal Box URL viene derivato automaticamente dall'URL di InfluxDB\nNuovi stati sotto wallbox control: start, stop, mode, currentMode, connettoreStatus",
-        "es": "Añadido control opcional de caja de pared a través de la interfaz web Enpal Box (Blazor SignalR)\nNueva opción de configuración: wallbox enabled (checkbox); Enpal Box URL se deriva automáticamente de InfluxDB URL\nNuevos estados bajo wallbox control: inicio, parada, modo, corrienteMode, conectorStatus",
-        "pl": "Dodano opcjonalne sterowanie tapetą za pomocą interfejsu Enpal Box (Blazor SignalR)\nNowa opcja konfiguracyjna: wallbox _ enable (opcja wyboru); URL Enpal Box jest automatycznie uzyskiwany z URL InfluxDB\nNowe stany pod wallbox _ control: start, stop, mode, currentMode, connectStatus",
-        "uk": "Додано додатковий контроль стінок через веб-інтерфейс Enpal Box (Blazor SignalR)\nНовий параметр налаштування: Wallbox enabled (checkbox); URL Enpal Box отримується автоматично з URL-адреси InfluxDB\nНові стани під стінкою контроль: початок, зупинки, режим, поточнийMode, роз'ємStatus",
-        "zh-cn": "通过 Enpal Box 网页界面( Blazor SignalR) 添加可选的墙框控制\n新建配置选项: 墙盒  启用( checkbox); Enpal Box URL 由 InfluxDB URL 自动生成\n在墙框 控制下新建状态:开始、停止、模式、当前模式、连接器状态"
       }
     },
     "titleLang": {
