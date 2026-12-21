@@ -63,8 +63,19 @@ class Enpal extends utils.Adapter {
 		}
 	}
 
+	async ensureInfoChannel() {
+		await this.setObjectNotExistsAsync('info', {
+			type: 'channel',
+			common: {
+				name: 'Information',
+			},
+			native: {},
+		});
+	}
+
 	async onReady() {
 		await this.ensureAdapterRootMeta();
+		await this.ensureInfoChannel();
 
 		const influxUrl = this.config.influx_url || 'http://localhost:8086';
 		const influxToken = this.config.influx_token || '';

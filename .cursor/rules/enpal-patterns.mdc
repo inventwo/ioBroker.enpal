@@ -31,6 +31,7 @@ alwaysApply: false
 - Start polling with `this.setInterval` in `onReady()`; stop with `this.clearInterval` in `onUnload()`
 - In `onReady()`: set `info.connection` to `false` first; switch to `true` only after a successful query
 - Always call `callback()` in `onUnload()`, even on error
+- Object tree: create parent folders/channels before child states (`enpal.0` needs no object; `enpal.0.info` must exist as a channel above `info.connection`)
 
 ## State model (InfluxDB)
 

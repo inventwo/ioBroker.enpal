@@ -136,6 +136,10 @@ enpal.0.wallbox_control.<state>
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Updated @iobroker/testing to 6.3.4 (repository checker S0064)
+- (skvarel) Created missing `info` channel above `info.connection`
+
 ### 0.4.4 (2026-09-24)
 - (skvarel) Updated @iobroker/adapter-core to 3.4.3 (repository checker W0034)
 - (skvarel) Updated CI check action to testing-action-check@v2 (repository checker W3028)
