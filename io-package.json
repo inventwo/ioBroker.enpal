@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "enpal",
-    "version": "0.4.4",
+    "version": "0.5.0",
     "news": {
+      "0.5.0": {
+        "en": "Updated @iobroker/testing to 6.3.4 (repository checker S0064)\nCreated missing `info` channel above `info.connection`",
+        "de": "@iobroker /testing auf 6.3.4 aktualisiert (Repository-Checker S0064)\nFehlendes „Info“ -Kanal über „info.connection“ erstellt",
+        "ru": "Обновлено @iobroker /testing до 6.3.4 (средство проверки репозитория S0064)\nСоздан отсутствующий канал `info` над `info.connection`",
+        "pt": "Atualizou @iobroker /testing para 6.3.4 (verificador S0064)\nCriado o canal `info` ausente acima de `info.connection`",
+        "nl": "@iobroker /testing bijgewerkt naar 6.3.4 (repository checker S0064)\nOntbrekend `info'-kanaal aangemaakt boven `info.connection`",
+        "fr": "Mise à jour de @iobroker /testing en 6.3.4 (Repository Checker S0064)\nLa chaîne « info » manquante a été créée au-dessus de « info.connection »",
+        "it": "@iobroker /testing aggiornato a 6.3.4 (Repository Checker S0064)\nHa creato il canale «info» mancante sopra «info.connection»",
+        "es": "Se actualizó @iobroker /testing a 6.3.4 (comprobador de repositorios S0064)\nCreó el canal «info» que faltaba por encima de «info.connection»",
+        "pl": "Zaktualizowano @iobroker /testing do wersji 6.3.4 (moduł sprawdzania repozytorium S0064)\nUtworzono brakujący kanał `info` powyżej `info.connection`",
+        "uk": "Оновлено @iobroker /тестування до 6.3.4 (перевірка сховища S0064)\nСтворено відсутній канал `info` над `info.connection`",
+        "zh-cn": "将 @iobroker /testing 更新到 6.3.4（存储库检查器 S0064）\n在 “info.connection” 上方创建了缺失的 “信息” 频道"
+      },
       "0.4.4": {
         "en": "Updated @iobroker/adapter-core to 3.4.3 (repository checker W0034)\nUpdated CI check action to testing-action-check@v2 (repository checker W3028)\nUpdated @iobroker/testing to 6.2.2 and release-script-plugin-license to 5.2.2",
         "de": "@iobroker /adapter-core auf 3.4.3 aktualisiert (Repository-Checker W0034)\nCI-Prüfung auf testing-action-check @v2 aktualisiert (Repository-Checker W3028)\n@iobroker /testing auf 6.2.2 und release-script-plugin-license auf 5.2.2 aktualisiert",
@@ -80,19 +93,6 @@
         "pl": "Dodano opcjonalne sterowanie tapetą za pomocą interfejsu Enpal Box (Blazor SignalR)\nNowa opcja konfiguracyjna: wallbox _ enable (opcja wyboru); URL Enpal Box jest automatycznie uzyskiwany z URL InfluxDB\nNowe stany pod wallbox _ control: start, stop, mode, currentMode, connectStatus",
         "uk": "Додано додатковий контроль стінок через веб-інтерфейс Enpal Box (Blazor SignalR)\nНовий параметр налаштування: Wallbox enabled (checkbox); URL Enpal Box отримується автоматично з URL-адреси InfluxDB\nНові стани під стінкою контроль: початок, зупинки, режим, поточнийMode, роз'ємStatus",
         "zh-cn": "通过 Enpal Box 网页界面( Blazor SignalR) 添加可选的墙框控制\n新建配置选项: 墙盒  启用( checkbox); Enpal Box URL 由 InfluxDB URL 自动生成\n在墙框 控制下新建状态:开始、停止、模式、当前模式、连接器状态"
-      },
-      "0.2.2": {
-        "en": "Migrated project rules from GitHub Copilot to Cursor rules\nUpdated @alcalzone/release-script to 5.2.1 to fix repository checker error E0036\nUpdated @tsconfig/node22 to 22.0.5\nFixed mixed indentation in admin/jsonConfig.json",
-        "de": "Geförderte Projektregeln von GitHub Copilot zu Cursor-Regeln\nAktualisiert @alcalzone/Release-script auf 5.2.1, um Repository-Checker-Fehler E0036 zu beheben\nAktualisiert @tsconfig/node22 bis 22.0.5\nFeste gemischte Eindrücke in admin/jsonConfig.json",
-        "ru": "Миграционные правила проекта от GitHub Copilot до Cursor\nОбновлен @alcalzone/release-script до 5.2.1 для исправления ошибки проверки хранилища E0036\nОбновленный @tsconfig/node22 до 22.0.5\nФиксированная смешанная вставка в admin/jsonConfig.json",
-        "pt": "Regras de projeto modificadas do Copiloto GitHub para as regras do Cursor\nAtualizado @alcalzone/release-script para 5.2.1 para corrigir o erro de verificação do repositório E0036\nAtualizado @tsconfig/node22 para 22.0.5\nIndentação mista fixa em admin/jsonConfig.json",
-        "nl": "Migrated project regels van GitHub Copilot naar Cursor regels\nBijgewerkt @alcalzone/release-script naar 5.2.1 om repository-checkerfout E0036 te herstellen\nBijgewerkt @tsconfig/node22 tot 220,5\nVaste gemengde inspringing in admin/jsonConfig.json",
-        "fr": "Règles de projet modifiées du copilote GitHub aux règles Cursor\nMise à jour @alcalzone/release-script au 5.2.1 pour corriger l'erreur de vérification du dépôt E0036\nActualisé @tsconfig/node22 à 220,5\nCorrection de l'indentation mixte dans admin/jsonConfig.json",
-        "it": "Regole di progetto migrate da GitHub Copilot a regole Cursor\nAggiornato @alcalzone/release-script a 5.2.1 per correggere l'errore di checker del repository E0036\nAggiornato @tsconfig/node22 a 22.0.5\nIndentazione mista fissa in admin/jsonConfig.json",
-        "es": "Migrated project rules from GitHub Copilot to Cursor rules\nActualizado @alcalzone/release-script a 5.2.1 para corregir el error del repositorio E0036\nActualizado @tsconfig/node22 a 22.0.5\nIndentación mixta fija en admin/jsonConfig.json",
-        "pl": "Migrowane zasady projektu z GitHub Copilot do zasad kursora\nAktualizacja @ alcalzone / release- script do 5.2.1, aby naprawić błąd kontrolera repozytorium E0036\nAktualizacja @ tsconfig / node22 do 22.0.5\nNaprawiono wcięcie mieszane w admin / jsonConfig.json",
-        "uk": "Миттєві правила проекту від GitHub Copilot до правил Cursor\nОновлено @alcalzone/видання до 5.2.1, щоб виправити помилки репозиторій\nОновлено @tsconfig/node22 до 22.0.5\nФіксований змішаний відступ в адмін / jsonConfig.json",
-        "zh-cn": "从 GitHub 副驾驶到光标规则\n更新 @alcalzone/ release-script 到 5.2.1 以固定仓库检查器错误 E0036\n更新为 @tsconfig/node22 到 22.0\n固定混合缩进"
       }
     },
     "titleLang": {

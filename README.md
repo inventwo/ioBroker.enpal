@@ -136,7 +136,7 @@ enpal.0.wallbox_control.<state>
 <!--
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.5.0 (2026-12-21)
 - (skvarel) Updated @iobroker/testing to 6.3.4 (repository checker S0064)
 - (skvarel) Created missing `info` channel above `info.connection`
 
@@ -155,12 +155,6 @@ enpal.0.wallbox_control.<state>
 
 ### 0.4.1 (2026-06-10)
 - (skvarel) Typed adapter and instance root namespaces as meta folders for a cleaner object tree
-
-### 0.4.0 (2026-06-07)
-- (skvarel) Added read-only wallbox state automaticChargeStatus (automatic charge on plug-in, from /deviceMessages)
-- (skvarel) Fixed connectorStatus normalization for OCPP values (e.g. SuspendedEV instead of Suspendedev)
-- (skvarel) Documented wallbox connector status values in README
-- (skvarel) Added conditional wallbox help tab with data point and status documentation
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
