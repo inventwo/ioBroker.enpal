@@ -136,6 +136,9 @@ enpal.0.wallbox_control.<state>
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Modified copyright year
+
 ### 0.5.1 (2026-12-21)
 - (skvarel) Raised minimum js-controller dependency to 7.0.7 (repository checker E1057)
 
@@ -162,7 +165,7 @@ enpal.0.wallbox_control.<state>
 ## License
 MIT License
 
-Copyright (c) 2026 skvarel <skvarel@inventwo.com>
+Copyright (c) 2027 skvarel <skvarel@inventwo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

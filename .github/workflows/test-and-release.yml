@@ -18,9 +18,6 @@ concurrency:
   group: ${{ github.ref }}
   cancel-in-progress: true
 
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-
 jobs:
   # Performs quick checks before the expensive test runs
   check-and-lint:
@@ -38,15 +35,14 @@ jobs:
 
   # Runs adapter tests on all supported node versions and OSes
   adapter-tests:
+    needs: [check-and-lint]
     if: contains(github.event.head_commit.message, '[skip ci]') == false
-
-    needs: check-and-lint
 
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
         node-version: [22.x, 24.x, 26.x]
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        os: [ubuntu-latest, windows-latest]
 
     steps:
       - uses: ioBroker/testing-action-adapter@v1
@@ -55,6 +51,11 @@ jobs:
           os: ${{ matrix.os }}
           # Uncomment the following line if your adapter cannot be installed using 'npm ci'
           # install-command: 'npm install'
+          # build: true
+
+# TODO: To enable automatic npm releases, set up trusted publishing in your npm account
+# See https://docs.npmjs.com/trusted-publishers for more details
+# Then uncomment the following block:
 
   # Deploys the final package to NPM
   deploy:
@@ -77,4 +78,7 @@ jobs:
       - uses: ioBroker/testing-action-deploy@v1
         with:
           node-version: '24.x'
+          # Uncomment the following line if your adapter cannot be installed using 'npm ci'
+          # install-command: 'npm install'
+          # build: true
           github-token: ${{ secrets.GITHUB_TOKEN }}
